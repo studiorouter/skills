@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "studiorouter",
+  "owner": {
+    "name": "Studio Router",
+    "url": "https://studiorouter.com"
+  },
+  "plugins": [
+    {
+      "name": "studiorouter",
+      "description": "Generate and edit AI videos, images and audio across multiple providers at provider cost — no subscriptions, no generation markup. Bundles the Studio Router MCP server and agent skill.",
+      "source": "./"
+    }
+  ]
+}

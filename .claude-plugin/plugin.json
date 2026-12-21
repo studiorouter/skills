@@ -1,0 +1,20 @@
+{
+  "name": "studiorouter",
+  "version": "1.0.0",
+  "description": "Generate and edit AI videos, images and audio across multiple providers at provider cost — no subscriptions, no generation markup. Bundles the Studio Router MCP server and agent skill.",
+  "author": {
+    "name": "Studio Router",
+    "url": "https://studiorouter.com"
+  },
+  "homepage": "https://studiorouter.com/connect",
+  "repository": "https://github.com/studiorouter/skills",
+  "license": "MIT",
+  "keywords": [
+    "studiorouter",
+    "mcp",
+    "video-generation",
+    "image-generation",
+    "audio-generation",
+    "ai-media"
+  ]
+}
