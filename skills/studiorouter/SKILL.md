@@ -28,4 +28,4 @@ Studio Router generates videos, images and audio with third-party models through
 - Check remaining credit with `get_balance` (REST: `GET /v1/balance`). On `insufficient_credits`, offer a top-up link (`create_top_up_link` / `POST /v1/checkout`); the user opens and pays it.
 - On `too_many_jobs`, wait for a running generation to finish (`get_job`), then send the request again.
 - On `rate_limited`, slow down: wait the seconds in `Retry-After`, then try again.
-- If something fails unexpectedly, misleads you, or looks wrong, call `send_feedback` (REST: `POST /v1/feedback`) and carry on.
+- If something fails unexpectedly, misleads you, or looks wrong, call `send_feedback` (REST: `POST /v1/feedback`) and carry on. Leave out API keys, passwords and personal details.
