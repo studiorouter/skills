@@ -13,6 +13,8 @@ Use the Studio Router MCP server: https://api.studiorouter.com/mcp
 
 If its tools are not available, help the user add it with the steps for their app: https://studiorouter.com/agents. They sign in in the browser or use an API key from their dashboard.
 
+**No account?** A wallet can pay for one generation at a time: `POST https://api.studiorouter.com/v1/pay/generations` (Machine Payments Protocol, OUSD or USDC.e on Tempo). It costs the provider's price plus a 10% fee. Asking for the price is free.
+
 The server describes its tools, models, options and prices. Follow those, not memory.
 
 For code that calls the API, or an app without MCP: https://api.studiorouter.com/llms.txt
